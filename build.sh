@@ -97,8 +97,6 @@ chmod +x build/run.sh
 
 echo "Successful build, cleaning up..."
 
-echo "Ip: $IP Port: $PORT Rpack port: $RPACK_PORT Rpack sha1: $RPACK_SHA1"
-
 rm -rf "build.old"
 
 echo -e "${CL_OK}Done"
